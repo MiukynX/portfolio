@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <h2>Профиль Алишера ВТКО201</h2>
+
+            <ul>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#project">Проект</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <h1>Аипов Алишер</h1>
+
+            <p>
+                Студент и начинающий веб-разработчик
+            </p>
+
+            <button id="openModal">
+                Обратная связь
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/me.jpg" alt="Alisher">
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+    <h2>Обо мне</h2>
+
+    <p>
+        Меня зовут Аипов Алишер.
+        Родился 26.11.2006.
+        Учусь в университете имени Жубанова
+        на специальности
+        «Вычислительная техника и программное обеспечение».
+    </p>
+
+    <br>
+
+    <p>
+        Интересуюсь IT и разработкой игр.
+        На данный момент больше всего
+        нравится язык программирования C#.
+    </p>
+
+    <br>
+
+    <p>
+        Бывший спортсмен.
+        11 лет занимался ушу саньда,
+        также занимался волейболом,
+        плаванием и бегом.
+    </p>
+
+    <br>
+
+    <p>
+        Имею большое количество медалей
+        и звание заслуженного мастера спорта
+        по ушу саньда.
+    </p>
+
+    <br>
+
+    <p>
+        Спортивные достижения:
+        присед — 105 кг,
+        дистанция в беге — 25 км.
+    </p>
+
+    <br>
+
+    <p>
+        Постоянно развиваюсь,
+        изучаю английский язык,
+        занимаюсь спортом
+        и стараюсь становиться лучше каждый день.
+    </p>
+
+    <br>
+
+    <p>
+        Моя цель —
+        добиться успеха,
+        быть счастливым,
+        здоровым
+        и реализовать себя в IT.
+    </p>
+
+</section>
+
+    <!-- PROJECT -->
+    <section id="project">
+
+    <h2>О проекте</h2>
+
+    <p>
+        Проект «Техникалық Қолдау Жүйесі»
+        представляет собой систему технической поддержки
+        с использованием базы данных.
+    </p>
+
+    <br>
+
+    <p>
+        Система предназначена для хранения,
+        обработки и управления заявками пользователей.
+    </p>
+
+    <br>
+
+    <p>
+        В проекте используются:
+        C# для разработки логики приложения,SqlLite для хранения данных
+        а также работа с базой данных.
+    </p>
+
+    <br>
+
+    <p>
+        Основные возможности системы:
+    </p>
+
+    <br>
+
+    <ul class="project-list">
+        <li>Регистрация пользователей</li>
+        <li>Создание заявок</li>
+        <li>Хранение данных в базе</li>
+        <li>Просмотр обращений</li>
+        <li>Управление технической поддержкой</li>
+    </ul>
+
+    <br>
+
+    <a href="files/HelpDesk.zip" download class="download-btn">
+        Скачать проект
+    </a>
+
+
+    <div class="carousel-wrapper">
+
+    <div class="carousel-container">
+
+        <button class="carousel-btn" id="prev">
+            ←
+        </button>
+
+        <img
+            src="images/project1.png"
+            id="carousel-image"
+            class="carousel-image"
+        >
+
+        <button class="carousel-btn" id="next">
+            →
+        </button>
+
+    </div>
+
+    <div class="dots">
+
+        <span class="dot active" onclick="setImage(0)"></span>
+
+        <span class="dot" onclick="setImage(1)"></span>
+
+        <span class="dot" onclick="setImage(2)"></span>
+
+        <span class="dot" onclick="setImage(3)"></span>
+
+    </div>
+
+</div>
+
+</section>
+
+<section class="second-project">
+
+    <h2>Монитор интернет-стабильности</h2>
+
+    <p>
+        Программа разработана на C#.
+        Система проверяет ping соединения,
+        анализирует стабильность сети
+        и сохраняет результаты проверки.
+    </p>
+
+    <br>
+
+    <p>
+        Возможности программы:
+    </p>
+
+    <br>
+
+    <ul class="project-list">
+        <li>Проверка ping</li>
+        <li>Проверка каждые 5 секунд</li>
+        <li>Логирование</li>
+        <li>Определение стабильности сети</li>
+        <li>Отображение статуса подключения</li>
+    </ul>
+
+    <br>
+
+    <a href="files/InternetMonitor.zip"
+    download
+    class="download-btn">
+
+        Скачать программу
+
+    </a>
+
+    <div class="carousel-wrapper">
+
+        <div class="carousel-container">
+
+            <button class="carousel-btn" id="prev2">
+                ←
+            </button>
+
+            <img
+                src="images/monitor1.png"
+                id="carousel-image2"
+                class="carousel-image"
+            >
+
+            <button class="carousel-btn" id="next2">
+                →
+            </button>
+
+        </div>
+
+        <div class="dots">
+
+            <span class="dot2 active2"
+            onclick="setImage2(0)"></span>
+
+            <span class="dot2"
+            onclick="setImage2(1)"></span>
+
+            <span class="dot2"
+            onclick="setImage2(2)"></span>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+    <h2>Навыки</h2>
+
+    <div class="skill">
+
+        <div class="skill-info">
+            <a href="https://developer.mozilla.org/ru/docs/Web/HTML"
+target="_blank">
+HTML
+</a>
+            <span>60%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar html"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-info">
+            <a href="https://developer.mozilla.org/ru/docs/Web/CSS"
+target="_blank">
+CSS
+</a>
+            <span>50%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar css"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-info">
+            <a href="https://www.jetbrains.com/idea/"
+target="_blank">
+JavaScript
+</a>
+            <span>70%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar js"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-info">
+            <a href="https://dotnet.microsoft.com/ru-ru/languages/csharp"
+target="_blank">
+C#
+</a>
+            <span>75%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar csharp"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-info">
+            <a href="https://developer.mozilla.org/ru/docs/Web/Python"
+target="_blank">
+Python
+</a>
+            <span>40%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar python"></div>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- PRICING -->
+    <section class="pricing-section">
+
+        <h2>Pricing Table</h2>
+
+        <div class="pricing">
+
+            <div class="plan">
+                <h3>Basic</h3>
+                <p>Бесплатно</p>
+            </div>
+
+            <div class="plan">
+                <h3>Pro</h3>
+                <p>5000 ₸</p>
+            </div>
+
+            <div class="plan">
+                <h3>Premium</h3>
+                <p>10000 ₸</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+
+        <h2>FAQ</h2>
+
+        <button class="accordion">
+            Что делает программа?
+        </button>
+
+        <div class="panel">
+            <p>
+                Проверяет стабильность интернет-соединения.
+            </p>
+        </div>
+
+        <button class="accordion">
+            Как часто идет проверка?
+        </button>
+
+        <div class="panel">
+            <p>
+                Каждые 5 секунд.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts">
+
+        <h2>Контакты</h2>
+
+        <p>Email: miukynx@mail.ru</p>
+        <p>Telegram: @Miukyn</p>
+
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <h2>Обратная связь</h2>
+
+            <input type="text" placeholder="Ваше имя">
+            <textarea placeholder="Сообщение"></textarea>
+
+            <button>Отправить</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
